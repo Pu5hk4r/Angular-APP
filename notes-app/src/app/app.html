@@ -1,0 +1,23 @@
+<div class="app">
+  <h1>{{ title }}</h1>
+
+  <div class="input-row">
+    <input
+      type="text"
+      [(ngModel)]="noteText"
+      placeholder="Write a note..."
+    />
+    <button (click)="addNote()">Add</button>
+  </div>
+
+  <p class="empty" *ngIf="notes.length === 0">
+    No notes yet ✨
+  </p>
+
+  <ul>
+    <li *ngFor="let note of notes; let i = index">
+      <span>{{ note }}</span>
+      <button class="delete" (click)="deleteNote(i)">❌</button>
+    </li>
+  </ul>
+</div>
