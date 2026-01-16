@@ -1,0 +1,53 @@
+####################################
+# FRONTEND (ANGULAR / NODE)
+####################################
+
+node_modules/
+dist/
+.angular/
+out-tsc/
+coverage/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+####################################
+# BACKEND (PYTHON – FASTAPI & DJANGO)
+####################################
+
+# Virtual environments
+backend-fastapi/venv/
+backend-django/venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+.env.*
+
+####################################
+# DJANGO SPECIFIC
+####################################
+
+db.sqlite3
+staticfiles/
+media/
+
+####################################
+# IDE / EDITORS
+####################################
+
+.vscode/
+.idea/
+.history/
+
+####################################
+# OS
+####################################
+
+.DS_Store
+Thumbs.db
